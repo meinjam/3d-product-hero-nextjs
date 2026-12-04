@@ -1,0 +1,99 @@
+@import "tailwindcss";
+
+:root {
+  --color-stage: #e6a4aa;
+  --color-stage-glow: #f0bcc1;
+  --color-crimson: #7a101b;
+  --color-crimson-hover: #620c15;
+  --color-crimson-deep: #560912;
+  --color-blush: #fbf1f2;
+  --color-white: #ffffff;
+}
+
+@theme inline {
+  --color-stage: var(--color-stage);
+  --color-crimson: var(--color-crimson);
+  --color-crimson-deep: var(--color-crimson-deep);
+  --color-blush: var(--color-blush);
+  --font-sans: var(--font-condensed), "Arial Narrow", Arial, sans-serif;
+  --font-handwritten: var(--font-handwritten), cursive;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--color-blush);
+  color: var(--color-crimson);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+::selection {
+  background-color: var(--color-crimson);
+  color: var(--color-blush);
+}
+
+/* Hand-drawn stop-motion wiggle matching the reference sketch overlays */
+@keyframes sketchWiggle {
+  0% {
+    transform: translate3d(0px, 0px, 0) rotate(0deg);
+  }
+  50% {
+    transform: translate3d(0.75px, -0.8px, 0) rotate(-0.65deg);
+  }
+  100% {
+    transform: translate3d(-0.6px, 0.55px, 0) rotate(0.55deg);
+  }
+}
+
+.animate-sketch-wiggle {
+  animation: sketchWiggle 0.8s steps(2, end) infinite;
+}
+
+/* Subtle organic levitation for hero stat circles */
+@keyframes badgeFloat {
+  0%,
+  100% {
+    transform: translate3d(0, 0px, 0);
+  }
+  50% {
+    transform: translate3d(0, -6px, 0);
+  }
+}
+
+.animate-badge-float-1 {
+  animation: badgeFloat 4.4s ease-in-out infinite;
+}
+
+.animate-badge-float-2 {
+  animation: badgeFloat 4.9s ease-in-out 0.6s infinite;
+}
+
+.animate-badge-float-3 {
+  animation: badgeFloat 4.6s ease-in-out 1.2s infinite;
+}
+
+/* Masked split-line reveal container */
+.split-line-mask {
+  overflow: hidden;
+  display: block;
+  padding-bottom: 0.05em;
+  margin-bottom: -0.05em;
+}
+
+.split-line-inner {
+  display: block;
+  will-change: transform;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-sketch-wiggle,
+  .animate-badge-float-1,
+  .animate-badge-float-2,
+  .animate-badge-float-3 {
+    animation: none !important;
+  }
+}
