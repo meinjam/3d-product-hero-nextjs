@@ -1,6 +1,14 @@
 # 3D Product Hero — Next.js (`3d-product-hero-nextjs`)
 
+[![Live Demo](https://img.shields.io/badge/Live-Demo-0EA5E9?style=for-the-badge&logo=vercel&logoColor=white)](https://3d-product-hero-nextjs.vercel.app)
+[![Next.js](https://img.shields.io/badge/Next.js-16-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)](https://nextjs.org/)
+[![Three.js](https://img.shields.io/badge/Three.js-WebGL-000000?style=for-the-badge&logo=threedotjs&logoColor=white)](https://threejs.org/)
+[![GSAP](https://img.shields.io/badge/GSAP-ScrollTrigger-88CE02?style=for-the-badge&logo=greensock&logoColor=black)](https://gsap.com/)
+[![TypeScript](https://img.shields.io/badge/TypeScript-5-3178C6?style=for-the-badge&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
+
 An interactive 3D product hero and landing experience for **More Nutrition — Matcha meets Protein**, built with Next.js, Three.js, GSAP, Tailwind CSS, and TypeScript.
+
+**Live Preview:** [3d-product-hero-nextjs.vercel.app](https://3d-product-hero-nextjs.vercel.app)
 
 ## Features
 
@@ -42,7 +50,6 @@ An interactive 3D product hero and landing experience for **More Nutrition — M
 │       ├── MorphButton.tsx
 │       ├── Navbar.tsx
 │       └── SketchAnnotations.tsx
-├── task/
 ├── next.config.ts
 ├── package.json
 └── tsconfig.json
